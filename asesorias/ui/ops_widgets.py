@@ -269,7 +269,7 @@ def notes_field(value="", height=60):
 
 def button(label, action):
     control = QPushButton(label)
-    control.clicked.connect(action)
+    control.clicked.connect(lambda: action())
     return control
 
 
